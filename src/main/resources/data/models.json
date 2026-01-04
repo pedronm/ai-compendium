@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "model": "GPT-4",
+    "company": "OpenAI",
+    "contextWindow": 8192
+  },
+  {
+    "id": 2,
+    "model": "GPT-3.5 Turbo",
+    "company": "OpenAI",    
+    "contextWindow": 4096
+  },
+  {
+    "id": 3,
+    "model": "Claude 3",
+    "company": "Anthropic",
+    "contextWindow": 200000,
+  },
+  {
+    "id": 4,
+    "model": "DeepSeek",
+    "company": "DeepSeek",
+    "contextWindow": 4096
+  }
+]
